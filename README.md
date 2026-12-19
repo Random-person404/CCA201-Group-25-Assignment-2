@@ -12,5 +12,5 @@ The project has two programs that run the same scenario:
  
 | File | Description |
 |---|---|
-| `withoutSynchronization.java` | No protection on the shared ticket count. Shows the concurrency problems (race condition, overselling, duplicate seats). |
-| `withSynchronization.java` | Uses a **binary semaphore** to protect the critical region. Shows the problems fixed. |
+| `WithoutSynchronization.java` | No protection on the shared ticket count. Shows the concurrency problems (race condition, overselling, duplicate seats). |
+| `WithSynchronization` | Uses a **binary semaphore** to protect the critical region. Shows the problems fixed. |

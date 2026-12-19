@@ -5,7 +5,7 @@ import java.util.concurrent.Semaphore;
  * Mechanism: binary semaphore s (initial value 1). acquire() = P(s), release() = V(s).
  */
 
-public class withSynchronization {
+public class WithSynchronization {
     static final int TOTAL_TICKETS = 5;
     static final int USERS = 10;
 
@@ -32,9 +32,9 @@ public class withSynchronization {
                     if (availableTickets > 0) {
                         int seat = TOTAL_TICKETS - availableTickets + 1;
                         Thread.sleep(5);
-                        availableTickets = availableTickets - 1;
                         booked = true;
                         System.out.println(getName() + " BOOKED seat " + seat);
+                        availableTickets = availableTickets - 1;
                     } else {
                         System.out.println(getName() + " found SOLD OUT");
                     }
