@@ -30,12 +30,10 @@ public class WithoutSynchronization {
             if (availableTickets > 0) {
 
                 // Step 2: Select a seat
-                int seat = TOTAL_TICKETS
-                        - availableTickets + 1;
+                int seat = TOTAL_TICKETS- availableTickets + 1;
 
                 System.out.println(
-                    getName() + " sees "
-                    + availableTickets + " ticket(s) left."
+                    getName() + " sees " + availableTickets + " ticket(s) left."
                 );
 
                 System.out.println(
